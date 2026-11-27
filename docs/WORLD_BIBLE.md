@@ -1,0 +1,4 @@
+# World bible — proposed, not canon
+Fictional Japanese mountain village and family-run winter inn, near a ski area. The resort operates seasonally. Snow delays buses and deliveries, making shared work matter. Warm wood, amber lamps, coats drying at the entrance; exterior blue-grey snow and dark cedar trees.
+Locations: reception/lobby, guest corridor, staff quarters, maintenance room, kitchen, courtyard. Start with lobby, yard and maintenance only. Avoid real hotel names and unsupported claims about Japanese customs. Research local hospitality and seasonal work before finalizing setting details.
+Tone: grounded, warm, gently humorous, occasional melancholy; not a disaster thriller. Ordinary objects carry memories: keys, gloves, notes, mugs. Spring and the end of the contract provide a natural long-term deadline.
