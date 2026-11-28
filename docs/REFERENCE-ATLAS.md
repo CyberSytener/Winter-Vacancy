@@ -1,5 +1,7 @@
 # Атлас слоёв Winter Memories RU 1.08
 
+[Проверка сборки и просмотрщиков](audits/2026-11-28-documentation.md#воспроизводимость-инструментов) · [Количественный анализ портретной выборки](reference/production/portrait-reuse.md) · [Контракт портрета Winter Vacancy](contracts/character_portrait.md)
+
 Инструмент собирает локальный каталог из установленной копии игры. Требуются Python 3 и Pillow. Путь установки указывает на каталог, содержащий Game.exe и www. Выходной каталог можно расположить рядом с клоном Winter Vacancy.
 
 ```powershell
