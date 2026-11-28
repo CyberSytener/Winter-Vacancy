@@ -1,0 +1,92 @@
+{
+  "order": [
+    0,
+    1,
+    2,
+    1
+  ],
+  "frame_duration_ms": 350,
+  "loop": true,
+  "characters": {
+    "Akane": {
+      "frames": [
+        "Akane/idle_0.png",
+        "Akane/idle_1.png",
+        "Akane/idle_2.png"
+      ],
+      "size": [
+        1024,
+        1792
+      ],
+      "pivot": [
+        512,
+        1792
+      ],
+      "face_offset_y": [
+        0,
+        4,
+        8
+      ]
+    },
+    "Mio": {
+      "frames": [
+        "Mio/idle_0.png",
+        "Mio/idle_1.png",
+        "Mio/idle_2.png"
+      ],
+      "size": [
+        1024,
+        1792
+      ],
+      "pivot": [
+        512,
+        1792
+      ],
+      "face_offset_y": [
+        0,
+        4,
+        8
+      ]
+    },
+    "Kaede": {
+      "frames": [
+        "Kaede/idle_0.png",
+        "Kaede/idle_1.png",
+        "Kaede/idle_2.png"
+      ],
+      "size": [
+        1024,
+        1792
+      ],
+      "pivot": [
+        512,
+        1792
+      ],
+      "face_offset_y": [
+        0,
+        4,
+        8
+      ]
+    },
+    "Shiori": {
+      "frames": [
+        "Shiori/idle_0.png",
+        "Shiori/idle_1.png",
+        "Shiori/idle_2.png"
+      ],
+      "size": [
+        1024,
+        1792
+      ],
+      "pivot": [
+        512,
+        1792
+      ],
+      "face_offset_y": [
+        0,
+        4,
+        8
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "owner-linen",
+  "version": 1,
+  "source": "Built-in ImageGen using the original Winter Vacancy innkeeper assets",
+  "master": "owner-linen-master.png",
+  "runtime": "../../game/assets/lobby/owner-linen.png",
+  "source_size": [1086, 1448],
+  "crop": [305, 72, 434, 1232],
+  "runtime_size": [46, 132],
+  "filter_for_export": "Lanczos",
+  "alpha_hit_threshold": 0.5,
+  "display_size": [43, 132],
+  "display_foot_offset": [19, 132],
+  "state": "The innkeeper holds linen until the first room preparation task is confirmed.",
+  "prompt": "A single small 2D pixel-art sprite of the original auburn-haired innkeeper, facing left in three-quarter view. Preserve her teal Nordic knit, navy skirt, dark tights, brown boots and silhouette. Give her a natural working pose with a small folded ivory linen stack held across the waist. Use crisp clusters, restrained shading, planted feet and transparent alpha."
+}

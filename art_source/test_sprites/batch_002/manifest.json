@@ -1,0 +1,238 @@
+[
+  {
+    "id": "candidate_001",
+    "name": "akane",
+    "version": 1,
+    "source": "source.png",
+    "source_crop": [
+      0,
+      58,
+      409,
+      1024
+    ],
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "pivot": [
+      512,
+      1792
+    ],
+    "face_region": [
+      [
+        458,
+        386
+      ],
+      [
+        511,
+        352
+      ],
+      [
+        621,
+        330
+      ],
+      [
+        652,
+        371
+      ],
+      [
+        643,
+        473
+      ],
+      [
+        599,
+        527
+      ],
+      [
+        558,
+        534
+      ],
+      [
+        492,
+        475
+      ]
+    ],
+    "frames": 1,
+    "files": [
+      "akane/portrait.png",
+      "akane/body.png",
+      "akane/face-neutral.png"
+    ],
+    "provenance": "Generated with ImageGen from text descriptions in project; no third-party game assets used.",
+    "status": "candidate; neutral expression only; runtime approval pending"
+  },
+  {
+    "id": "candidate_002",
+    "name": "mio",
+    "version": 1,
+    "source": "source.png",
+    "source_crop": [
+      406,
+      77,
+      758,
+      1024
+    ],
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "pivot": [
+      512,
+      1792
+    ],
+    "face_region": [
+      [
+        434,
+        384
+      ],
+      [
+        623,
+        383
+      ],
+      [
+        633,
+        428
+      ],
+      [
+        601,
+        486
+      ],
+      [
+        565,
+        525
+      ],
+      [
+        512,
+        525
+      ],
+      [
+        454,
+        473
+      ]
+    ],
+    "frames": 1,
+    "files": [
+      "mio/portrait.png",
+      "mio/body.png",
+      "mio/face-neutral.png"
+    ],
+    "provenance": "Generated with ImageGen from text descriptions in project; no third-party game assets used.",
+    "status": "candidate; neutral expression only; runtime approval pending"
+  },
+  {
+    "id": "candidate_003",
+    "name": "kaede",
+    "version": 1,
+    "source": "source.png",
+    "source_crop": [
+      768,
+      59,
+      1179,
+      1020
+    ],
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "pivot": [
+      512,
+      1792
+    ],
+    "face_region": [
+      [
+        432,
+        381
+      ],
+      [
+        505,
+        359
+      ],
+      [
+        614,
+        393
+      ],
+      [
+        607,
+        459
+      ],
+      [
+        565,
+        510
+      ],
+      [
+        522,
+        540
+      ],
+      [
+        465,
+        493
+      ]
+    ],
+    "frames": 1,
+    "files": [
+      "kaede/portrait.png",
+      "kaede/body.png",
+      "kaede/face-neutral.png"
+    ],
+    "provenance": "Generated with ImageGen from text descriptions in project; no third-party game assets used.",
+    "status": "candidate; neutral expression only; runtime approval pending"
+  },
+  {
+    "id": "candidate_004",
+    "name": "shiori",
+    "version": 1,
+    "source": "source.png",
+    "source_crop": [
+      1159,
+      71,
+      1536,
+      1020
+    ],
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "pivot": [
+      512,
+      1792
+    ],
+    "face_region": [
+      [
+        434,
+        409
+      ],
+      [
+        599,
+        361
+      ],
+      [
+        618,
+        403
+      ],
+      [
+        606,
+        466
+      ],
+      [
+        577,
+        512
+      ],
+      [
+        533,
+        527
+      ],
+      [
+        478,
+        492
+      ]
+    ],
+    "frames": 1,
+    "files": [
+      "shiori/portrait.png",
+      "shiori/body.png",
+      "shiori/face-neutral.png"
+    ],
+    "provenance": "Generated with ImageGen from text descriptions in project; no third-party game assets used.",
+    "status": "candidate; neutral expression only; runtime approval pending"
+  }
+]

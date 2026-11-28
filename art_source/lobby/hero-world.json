@@ -1,0 +1,33 @@
+{
+  "id": "hero-world",
+  "source": "Built-in ImageGen with original Winter Vacancy hero and innkeeper sprite",
+  "master": "hero-world-master.png",
+  "master_size": [
+    1086,
+    1448
+  ],
+  "crop": [
+    316,
+    95,
+    378,
+    1218
+  ],
+  "delivery": "../../game/assets/lobby/hero-world.png",
+  "delivery_format": "RGBA PNG",
+  "delivery_size": [
+    48,
+    140
+  ],
+  "visible_bounds_at_alpha_128": [
+    2,
+    1,
+    45,
+    139
+  ],
+  "foot_anchor": [
+    26,
+    139
+  ],
+  "facing": "right, three-quarter",
+  "prompt": "Use case: identity-preserve pixel-art adaptation for the original indie game Winter Vacancy. Asset type: one full-body transparent small-world sprite of the ADULT male protagonist, with a new full figure built from reference image 1. Image 1 is his existing original large character portrait and controls his identity, wheat-blond side-swept hair, amber eyes, navy winter jacket open over a cream hoodie and his subdued brown trousers. Image 2 is the original innkeeper small-sprite master and controls the rendering, proportions, warm restrained color clusters and outline, not the person's appearance. Draw ONE male sprite at the same almost-right size and visual scale as image 2; slightly taller, natural stylized adult proportions around four to four-and-a-half head heights. He is standing casually with both feet planted, facing viewer-right in three-quarter view, slightly elevated isometric narrative-game camera. His near hand loosely holds a backpack strap and the other is relaxed, grounded friendly face, brown rugged plain indoor winter boots. Crisp intentional 16-bit pixel-art clusters and simple material tones; big recognizable shapes that read in roughly 47\u201351 px by 137 px at game scale; colored one-pixel contours and no drifting noisy dithering. Center isolated full head-to-toe silhouette with visible edges, no other figure, shadow on floor, setting, text, labels or drawn checkerboard. Real transparent RGBA, ample margin at top and below both soles."
+}

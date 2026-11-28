@@ -19,6 +19,6 @@ A winter narrative RPG / visual novel about seasonal work at a small mountain in
 - `art_source/` — source artwork and provenance (when cleared for publication).
 - `tests/` — validation and regression tests.
 
-Open `game/project.godot` in Godot once the prototype is present. See AGENTS.md for development constraints.
+Open `game/project.godot` in Godot 4.3 and press F6 on the lobby scene or F5 to run the game.
 
-Status: preproduction; story and art decisions remain provisional until approved.
+First Shift opens in the lobby. Help the innkeeper prepare the guest room, or follow Kaede to the boiler room to restore heat. Visiting either location is free. Each confirmed task spends one of the two work periods. The [opening scene specification](docs/LOBBY.md) describes the routes and controls.

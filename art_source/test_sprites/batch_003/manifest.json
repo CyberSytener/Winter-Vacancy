@@ -1,0 +1,74 @@
+[
+  {
+    "id": "candidate_001",
+    "name": "Akane",
+    "file": "Akane.png",
+    "master": "Akane-master.png",
+    "version": 3,
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "frames": 1,
+    "pivot": [
+      512,
+      1792
+    ],
+    "source": "ImageGen; user-supplied style reference",
+    "status": "faceless body candidate; not runtime approved"
+  },
+  {
+    "id": "candidate_002",
+    "name": "Mio",
+    "file": "Mio.png",
+    "master": "Mio-master.png",
+    "version": 3,
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "frames": 1,
+    "pivot": [
+      512,
+      1792
+    ],
+    "source": "ImageGen; user-supplied style reference",
+    "status": "faceless body candidate; not runtime approved"
+  },
+  {
+    "id": "candidate_003",
+    "name": "Kaede",
+    "file": "Kaede.png",
+    "master": "Kaede-master.png",
+    "version": 3,
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "frames": 1,
+    "pivot": [
+      512,
+      1792
+    ],
+    "source": "ImageGen; user-supplied style reference",
+    "status": "faceless body candidate; not runtime approved"
+  },
+  {
+    "id": "candidate_004",
+    "name": "Shiori",
+    "file": "Shiori.png",
+    "master": "Shiori-master.png",
+    "version": 3,
+    "dimensions": [
+      1024,
+      1792
+    ],
+    "frames": 1,
+    "pivot": [
+      512,
+      1792
+    ],
+    "source": "ImageGen; user-supplied style reference",
+    "status": "faceless body candidate; not runtime approved"
+  }
+]

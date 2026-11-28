@@ -3,13 +3,13 @@ config_version=5
 
 [application]
 config/name="Winter Vacancy"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://scenes/lobby.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 
 [display]
 window/size/viewport_width=960
 window/size/viewport_height=540
-window/stretch/mode="canvas_items"
+window/stretch/mode="viewport"
 
 [rendering]
 renderer/rendering_method="gl_compatibility"

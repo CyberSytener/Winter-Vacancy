@@ -1,0 +1,34 @@
+{
+  "canvas": [
+    1024,
+    1792
+  ],
+  "base": "batch_003",
+  "face_offset_y": [
+    0,
+    4,
+    8
+  ],
+  "layers": {
+    "Akane": {
+      "neutral": "Akane/neutral.png",
+      "smile": "Akane/smile.png",
+      "surprise": "Akane/surprise.png"
+    },
+    "Mio": {
+      "neutral": "Mio/neutral.png",
+      "smile": "Mio/smile.png",
+      "surprise": "Mio/surprise.png"
+    },
+    "Kaede": {
+      "neutral": "Kaede/neutral.png",
+      "smile": "Kaede/smile.png",
+      "surprise": "Kaede/surprise.png"
+    },
+    "Shiori": {
+      "neutral": "Shiori/neutral.png",
+      "smile": "Shiori/smile.png",
+      "surprise": "Shiori/surprise.png"
+    }
+  }
+}
