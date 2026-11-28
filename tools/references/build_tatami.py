@@ -9,6 +9,12 @@ from pathlib import Path
 from PIL import Image
 
 
+def decode_reference_png(raw, key):
+    header = bytes(x ^ y for x, y in zip(raw[16:32], key))
+    with Image.open(io.BytesIO(header + raw[32:])) as image:
+        return image.convert("RGBA")
+
+
 def build(source, library):
     root = source / "www"
     section = library / "09-tatami-click"
@@ -21,8 +27,7 @@ def build(source, library):
     def extract(stem, name):
         original = root / "img/pictures" / (stem + ".rpgmvp")
         raw = original.read_bytes()
-        header = bytes(x ^ y for x, y in zip(raw[16:32], key))
-        image = Image.open(io.BytesIO(header + raw[32:])).convert("RGBA")
+        image = decode_reference_png(raw, key)
         target = section / (name + ".png")
         image.save(target)
         local = target.relative_to(library).as_posix()
