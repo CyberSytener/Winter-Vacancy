@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Татами · фигура и клик</title>
+<style>body{max-width:900px;margin:24px auto;padding:0 16px;background:#22232a;color:#eee9dd;font:17px/1.5 system-ui}canvas{display:block;background:#b8c9d1;width:min(100%,745px);height:auto;image-rendering:pixelated;margin:14px 0}label{margin-right:12px}a{color:#a9dfed}</style>
+<h1>Комната с татами · как выбирается фигура</h1>
+<label>Позиция <select id="place"><option value="LowerLeft">У раздвижной двери</option><option value="UpperLeft">У дальней стены</option><option value="UpperRight">Справа</option></select></label>
+<label>Фаза <select id="phase"><option>0</option><option>1</option></select></label><label><input type="checkbox" id="box"> Границы видимых пикселей</label>
+<canvas id="scene" width="745" height="400"></canvas><p id="result" aria-live="polite">Нажмите на фигуру или рядом с ней.</p>
+<p>Предметы и малая фигура взяты из установки. Плоский цвет за стенами — подложка просмотра. Выбраны герой №1 и вариант одежды №1; состояние конкретного сохранения не воспроизводилось.</p>
+<p>Комната занимает слот 1. Низкий стол выводится отдельно в (291, 219), его порядок рисования установлен в 14. Фигура выводится в (0, 0). Переключение позиции меняет сам файл. Видимая часть маленькая, прозрачное поле сохраняет привязку к комнате.</p>
+<p>CE 8 привязывает картинки 20–25 к CE 9. При нажатии плагин записывает номер картинки в переменную 47. В ветке Юи CE 9 проверяет совпадение местоположений (41 и 62) и номеров картинки (47 и 63); при обычных условиях вызывает CE 76. В других ветках возможен другой исход. <a href="commands.json">Исходные команды и индексы</a> · <a href="../manifest.json">Происхождение PNG</a>.</p>
+<script>
+const bounds=__BOUNDS__,ctx=scene.getContext("2d"),images={},masks={};
+function key(){return place.value+"-"+phase.value}
+function draw(){const k=key();ctx.clearRect(0,0,745,400);ctx.drawImage(images.room,0,0);ctx.drawImage(images.table,291,219);ctx.drawImage(images[k],0,0);if(box.checked){const [x,y,r,b]=bounds[k];ctx.strokeStyle="#c71e50";ctx.strokeRect(x+.5,y+.5,r-x,b-y)}}
+async function boot(){const names=["room","table",...Object.keys(bounds)];await Promise.all(names.map(async n=>{const im=new Image();im.src=n+".png";await im.decode();images[n]=im}));for(const k of Object.keys(bounds)){masks[k]=await loadMask(k)}draw();place.onchange=phase.onchange=box.onchange=draw;scene.onclick=e=>{const r=scene.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)*745/r.width),y=Math.floor((e.clientY-r.top)*400/r.height);const k=key(),[l,t,a,b]=bounds[k];const hit=x>=l&&x<a&&y>=t&&y<b&&masks[k][(y-t)*(a-l)+x-l]>0;result.textContent=hit?"Попадание по фигуре · слот "+({LowerLeft:24,UpperLeft:20,UpperRight:21}[place.value]):"За пределами видимой фигуры · разговор не открывается"}}
+async function loadMask(k){return Uint8Array.from(atob(encoded[k]),c=>c.charCodeAt(0))}
+const encoded=__MASKS__;boot().catch(e=>result.textContent=e.message);
+</script></html>
